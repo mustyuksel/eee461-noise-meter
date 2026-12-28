@@ -1,0 +1,16 @@
+# STM32CubeIDE build output and local settings
+Debug/
+Release/
+.metadata/
+.settings/language.settings.xml
+.settings/*sfrview*
+*.launch
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.bin
+*.hex
